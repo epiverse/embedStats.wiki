@@ -9,7 +9,7 @@ praful = await embedStats.unzipURL('https://raw.githubusercontent.com/epiverse/p
 ## Mason
 ### extract embeddings
 ```javascript
-mason.map(docs=>docs.embeddings[0].vector)
+await mason.map(docs=>docs.embeddings[0].vector)
 ```
 ### extract metadata
 ```javascript
