@@ -6,4 +6,12 @@ embedStats = await (await import('https://epiverse.github.io/embedStats/embedSta
 mason =  await (await fetch('https://raw.githubusercontent.com/epiverse/pubCloud/refs/heads/main/dceg_publications_title-abstract_gemini.json')).json()
 praful = await embedStats.unzipURL('https://raw.githubusercontent.com/epiverse/pathembed/refs/heads/main/tcgaSlideEmbeddings.json.zip')
 ```
-
+## Mason
+### extract embeddings
+```javascript
+mason.map(docs=>docs.embeddings[0].vector)
+```
+### extract metadata
+```javascript
+mason2tsv(['id','journalTitle','year','keywords'])
+```
