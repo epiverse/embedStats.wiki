@@ -13,5 +13,5 @@ mason.map(docs=>docs.embeddings[0].vector)
 ```
 ### extract metadata
 ```javascript
-mason2tsv(['id','journalTitle','year','keywords'])
+await embedStats.mason2tsv(['id','journalTitle','year','keywords'],mason))
 ```
