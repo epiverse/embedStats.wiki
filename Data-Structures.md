@@ -1,1 +1,1 @@
-lele
+The analysis of embedded spaces will need, at a minimum, two data structures. One will contain the embedding coordinates, and the other will provide the metadata describing the attributes of the entities embedded (text reports, images, etc). In this section we'll load a few data structures containing both. 
