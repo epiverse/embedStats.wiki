@@ -33,5 +33,7 @@ tsvPraful = vectorsPraful.map(v=>v.join('\t')).join('\n')
 // creating "vectorsPraful.tsv" file in downloads folder, 
 // that Excel will have no trouble loading as a ```n x m``` table:
 embedStats.saveFile(tsvPraful,"vectorsPraful.tsv")  
-``` 
+```
+which TFprojector will be happy to display:
+![tsvPraful](https://github.com/user-attachments/assets/cf29c762-c594-49b2-a015-6d70277bf1c7)
 
