@@ -30,5 +30,6 @@ and now format them as tsv, creating a table with ``` n=1833 rows```, each with 
 
 ```javascript
 tsvPraful = vectorsPraful.map(v=>v.join('\t')).join('\n')
+embedStats.saveFile(tsvPraful,"vectorsPraful.tsv")  // creating the corresponding "vectorsPraful.tsv" file in the downloads folder.
 ``` 
 
