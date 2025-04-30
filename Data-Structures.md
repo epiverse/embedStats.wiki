@@ -20,3 +20,4 @@ await embedStats.masonMeta2tsv(['id','journalTitle','year','keywords'],mason))
 ```javascript
 praful.map(x=>x.embedding)
 ```
+Note how "praful" is an array of objects where one of the attributes is "embedding" while "mason" stores the vectors as an entry in the attribute "embeddings".
