@@ -20,5 +20,5 @@ await embedStats.masonMeta2tsv(['id','journalTitle','year','keywords'],mason))
 ```javascript
 vectorsPraful = praful.map(x=>x.embedding)
 ```
-Note how "praful" is an array of objects where one of the attributes is "embedding" while "mason" stores the vectors as an entry in the attribute "embeddings". The resulting array of embedding vectors is of course the same, and can readily be converted in a tsv file that, for example, [tensorflow projector](https://projector.tensorflow.org) could consume.
+Note how "praful" is an array of objects where one of the attributes is "embedding" while "mason" stores the vectors as an entry in the attribute "embeddings". The resulting array of embedding vectors is of course the same, and can readily be converted in a tsv file that, for example, [tensorflow projector](https://projector.tensorflow.org) could consume. Let's start by recalling the number of points, ```m=1833``` and the dimensionality of each of them, ```n=768```.
 
