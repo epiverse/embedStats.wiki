@@ -26,5 +26,9 @@ Note how "praful" is an array of objects where one of the attributes is "embeddi
 n = vectorsPraful.length
 m = vectorsPraful[0].length
 ```
+and now format them as tsv, creating a table with ``` n=1833 rows```, each with ```m=768 values```:
 
+```javascript
+tsvPraful = vectorsPraful.map(v=>v.join('\t')).join('\n')
+``` 
 
