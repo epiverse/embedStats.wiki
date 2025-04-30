@@ -7,7 +7,7 @@ mason =  await (await fetch('https://raw.githubusercontent.com/epiverse/pubCloud
 praful = await embedStats.unzipURL('https://raw.githubusercontent.com/epiverse/pathembed/refs/heads/main/tcgaSlideEmbeddings.json.zip')
 ```
 ## Mason
-### extract embeddings
+### extract embedding vectors
 ```javascript
 await mason.map(docs=>docs.embeddings[0].vector)
 ```
@@ -16,6 +16,7 @@ await mason.map(docs=>docs.embeddings[0].vector)
 await embedStats.masonMeta2tsv(['id','journalTitle','year','keywords'],mason))
 ```
 ## Praful
-### Extract vectors as tsv
+### Extract embedding vectors
 ```javascript
+praful.map(x=>x.embedding)
 ```
