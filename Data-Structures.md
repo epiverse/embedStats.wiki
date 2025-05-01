@@ -38,4 +38,4 @@ which TFprojector will be happy to display:
 ![tsvPraful](https://github.com/user-attachments/assets/cf29c762-c594-49b2-a015-6d70277bf1c7)
 
 ### Extract metadata
-Praful's original object array treats vector embeddings just like a metadata attribute, i.e. ```praful.map(x=>x.embedding)```, so the creating of a tsv file with metadata should be straight forward.
+Praful's original object array treats vector embeddings just like a metadata attribute, i.e. ```praful.map(x=>x.embedding)```, will extract the embeddings. Similarly, the creating of a tsv file with metadata should be straight forward.
