@@ -48,8 +48,8 @@ uniqueLength = [... new Set(praful.map(x=>x.submitter_id))].length
 ### Metadata String
 Generating metadata file for tensorflow projector
 ```javascript
-tsvPrafulMeta = (await (await import('./embedStats.mjs'))).docs2meta(praful,['submitter_id','case_id'])
+tsvPrafulMeta = (await (await import('https://epiverse.github.io/embedStats/embedStats.mjs'))).docs2meta(praful,['submitter_id','case_id'])
 ```
 ```javascript
-(await (await import('./embedStats.mjs'))).saveFile(tsvPrafulMeta,'tsvPrafulMeta.tsv')
+(await (await import('https://epiverse.github.io/embedStats/embedStats.mjs'))).saveFile(tsvPrafulMeta,'tsvPrafulMeta.tsv')
 ```
