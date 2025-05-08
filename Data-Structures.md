@@ -41,6 +41,15 @@ which TFprojector will be happy to display:
 Praful's original object array treats vector embeddings just like a metadata attribute, i.e. ```praful.map(x=>x.embedding)```, will extract the embeddings. Similarly, the creation of a tsv file with metadata should be straight forward. Note the embeddings array, ```vectorPraful```,  has 1833 entries, but the associated attribute ```sumbitter_id``` only has 662 unique submitters. The metadata format could therefore be used to study which submitters are associated with more than one submission.
 
 #### Count unique submitter_id
+Checking the ```662``` unique count:
 ```javascript
 uniqueLength = [... new Set(praful.map(x=>x.submitter_id))].length
+```
+### Metadata String
+Generating metadata file for tensorflow projector
+```javascript
+tsvPrafulMeta = (await (await import('./embedStats.mjs'))).docs2meta(praful,['submitter_id','case_id'])
+```
+```javascript
+(await (await import('./embedStats.mjs'))).saveFile(tsvPrafulMeta,'tsvPrafulMeta.tsv')
 ```
