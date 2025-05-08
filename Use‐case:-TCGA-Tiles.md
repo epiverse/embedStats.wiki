@@ -20,5 +20,5 @@ embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 
 ```javascript
 metaTsv = embedStats.docs2meta(docs,['tcgaClass'])
-embedStats.saveFile(metaTsv,"vectorsTCGAtiles.tsv")
+embedStats.saveFile(metaTsv,"metaTCGAtiles.tsv")
 ```
