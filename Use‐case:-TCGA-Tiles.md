@@ -1,4 +1,17 @@
 In this use-case we'll be loading tensors and metadata from Praful's 
 
+## The Data
 
-'https://raw.githubusercontent.com/PrafulB/fese/refs/heads/main/data/wsiPatchEmbeddings.json'
+```javascript
+url = 'https://raw.githubusercontent.com/PrafulB/fese/refs/heads/main/data/wsiPatchEmbeddings.json';
+docs= await (await fetch(url)).json()
+```
+
+## Extracting embeddings
+
+```javascript
+vectors = docs.map(d=>d.embedding)
+vectorsTsv = vectors.map(v=>v.join('\t')).join('\n')
+embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
+```
+
