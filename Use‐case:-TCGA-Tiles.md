@@ -15,3 +15,9 @@ vectorsTsv = vectors.map(v=>v.join('\t')).join('\n')
 embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 ```
 
+## Extracting tissue type
+
+```javascript
+metaTsv = embedStats.docs2meta(docs,['tcgaClass'])
+embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
+```
