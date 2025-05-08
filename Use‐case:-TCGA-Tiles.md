@@ -1,8 +1,9 @@
 In this use-case we'll be loading tensors and metadata from Praful's 
 
-## The Data
+## DK + Data
 
 ```javascript
+embedStats = await (await import('https://epiverse.github.io/embedStats/embedStats.mjs'))
 url = 'https://raw.githubusercontent.com/PrafulB/fese/refs/heads/main/data/wsiPatchEmbeddings.json';
 docs= await (await fetch(url)).json()
 ```
