@@ -38,4 +38,9 @@ which TFprojector will be happy to display:
 ![tsvPraful](https://github.com/user-attachments/assets/cf29c762-c594-49b2-a015-6d70277bf1c7)
 
 ### Extract metadata
-Praful's original object array treats vector embeddings just like a metadata attribute, i.e. ```praful.map(x=>x.embedding)```, will extract the embeddings. Similarly, the creation of a tsv file with metadata should be straight forward. Note the embeddings array, ```vectorPraful```,  has 1833 antries, but the associated attribute ```sumbitter_id``` only has 662 unique submitters. The metadata format could therefore be used to study which submitters are associated with more than one submission..
+Praful's original object array treats vector embeddings just like a metadata attribute, i.e. ```praful.map(x=>x.embedding)```, will extract the embeddings. Similarly, the creation of a tsv file with metadata should be straight forward. Note the embeddings array, ```vectorPraful```,  has 1833 entries, but the associated attribute ```sumbitter_id``` only has 662 unique submitters. The metadata format could therefore be used to study which submitters are associated with more than one submission.
+
+#### Count unique submitter_id
+```javascript
+uniqueLength = [... new Set(praful.map(x=>x.submitter_id))].length
+```
