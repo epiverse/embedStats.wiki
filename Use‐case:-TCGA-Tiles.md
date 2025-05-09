@@ -22,3 +22,11 @@ embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 metaTsv = embedStats.docs2meta(docs,['tcgaClass'])
 embedStats.saveFile(metaTsv,"metaTCGAtiles.tsv")
 ```
+### Sidenote for coders
+
+For developers using the browser devTools as an IDE, importing the SDK dynamically may be particularly convenient. Note how code doesn't need to be updated back in github, keeping it all the SDK invocations local:
+
+```javascript
+metaTsv = (await (await import('./embedStats.mjs'))).docs2meta(docs,['tcgaClass'])
+```
+Of course, one still has to replace ```./embedStats.mjs``` by ```'https://epiverse.github.io/embedStats/embedStats.mjs'``` when the github hosted version needs to be synchronized.
