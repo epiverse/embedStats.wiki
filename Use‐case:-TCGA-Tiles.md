@@ -22,7 +22,7 @@ embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 metaTsv = embedStats.docs2meta(docs,['tcgaClass'])
 embedStats.saveFile(metaTsv,"metaTCGAtiles.tsv")
 ```
-### Sidenote for coders
+#### Sidenote for coders
 
 For developers using the browser devTools as an IDE, importing the SDK dynamically may be particularly convenient. Note how code doesn't need to be updated back in github, keeping it all the SDK invocations local:
 
@@ -39,3 +39,7 @@ back to
 'https://epiverse.github.io/embedStats/embedStats.mjs'
 ```
 to update the github hosted version of the SDK.
+
+#### You'd never guess
+
+If you are preparing your metadata tsv files for tensorflow projector, remember (or an error message will) that single column attributes (i.e. there is only one attribute, say ```'tcgaClass'``` in this use-case) does not need the header line
