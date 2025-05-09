@@ -1,6 +1,6 @@
 In this use-case we'll be loading tensors and metadata from Praful's 
 
-## DK + Data
+## SDK + Data
 
 ```javascript
 embedStats = await (await import('https://epiverse.github.io/embedStats/embedStats.mjs'))
