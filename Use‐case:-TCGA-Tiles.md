@@ -49,5 +49,7 @@ metaTsv=metaTsv.replace(/^[^\n]+\n/,'')
 
 ## Snapshots with and without neighbors.
 
+#### All together
 ![Screenshot 2025-05-09 at 11 34 06 AM](https://github.com/user-attachments/assets/0197503a-9eea-4d2e-b102-c86c23b8caf8)
+#### Closest neighbors
 ![Screenshot 2025-05-09 at 11 33 48 AM](https://github.com/user-attachments/assets/bbfb57dd-1dd1-4cff-8bad-93ae86607f09)
