@@ -41,7 +41,7 @@ back to
 ```
 to update the github hosted version of the SDK.
 
-### headless individual metadata, you'd never guess ;-)
+#### Headless individual metadata, you'd never guess ;-)
 
 If you are preparing your metadata tsv files for tensorflow projector, remember (or an error message will) that single column attributes (i.e. there is only one attribute, say ```['tcgaClass']``` in this use-case) does not expect the header line. You could fix that with
 
