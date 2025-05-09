@@ -31,11 +31,11 @@ metaTsv = (await (await import('./embedStats.mjs'))).docs2meta(docs,['tcgaClass'
 ```
 Of course, one has to remember to replace
 ```javascript
-./embedStats.mjs
+'./embedStats.mjs'
 ``` 
-by 
+back to 
 
 ```javascript
 'https://epiverse.github.io/embedStats/embedStats.mjs'
 ```
-when the github hosted version needs to be synchronized.
+to update the github hosted version of the SDK.
