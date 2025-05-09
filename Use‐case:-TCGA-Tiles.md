@@ -15,8 +15,6 @@ vectors = docs.map(d=>d.embedding)
 vectorsTsv = vectors.map(v=>v.join('\t')).join('\n')
 embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 ```
-## Snapshots with and without neighbors.
-
 ## Extracting tissue type
 
 ```javascript
@@ -49,3 +47,7 @@ If you are preparing your metadata tsv files for tensorflow projector, remember 
 metaTsv=metaTsv.replace(/^[^\n]+\n/,'')
 ```
 
+## Snapshots with and without neighbors.
+
+![Screenshot 2025-05-09 at 11 34 06 AM](https://github.com/user-attachments/assets/0197503a-9eea-4d2e-b102-c86c23b8caf8)
+![Screenshot 2025-05-09 at 11 33 48 AM](https://github.com/user-attachments/assets/bbfb57dd-1dd1-4cff-8bad-93ae86607f09)
