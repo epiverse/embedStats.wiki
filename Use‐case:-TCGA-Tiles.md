@@ -15,6 +15,7 @@ vectors = docs.map(d=>d.embedding)
 vectorsTsv = vectors.map(v=>v.join('\t')).join('\n')
 embedStats.saveFile(vectorsTsv,"vectorsTCGAtiles.tsv")
 ```
+## Snapshots with and without neighbors.
 
 ## Extracting tissue type
 
