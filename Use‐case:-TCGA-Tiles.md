@@ -29,4 +29,13 @@ For developers using the browser devTools as an IDE, importing the SDK dynamical
 ```javascript
 metaTsv = (await (await import('./embedStats.mjs'))).docs2meta(docs,['tcgaClass'])
 ```
-Of course, one still has to replace ```./embedStats.mjs``` by ```'https://epiverse.github.io/embedStats/embedStats.mjs'``` when the github hosted version needs to be synchronized.
+Of course, one has to remember to replace
+```javascript
+./embedStats.mjs
+``` 
+by 
+
+```javascript
+'https://epiverse.github.io/embedStats/embedStats.mjs'
+```
+when the github hosted version needs to be synchronized.
