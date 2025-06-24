@@ -46,10 +46,9 @@ If you are preparing your metadata tsv files for tensorflow projector, remember 
 ```javascript
 metaTsv=metaTsv.replace(/^[^\n]+\n/,'')
 ```
-# [tileTensor projection](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/981283ebc8fc66dff771178f08225c98/raw/5149bb547d531cf2e3472a5c7567e8e0ffbf8583/tileTensor.json) [url](https://bit.ly/wsiTiles).
+# [tileTensor projection](https://projector.tensorflow.org/?config=https://gist.githubusercontent.com/jonasalmeida/981283ebc8fc66dff771178f08225c98/raw/5149bb547d531cf2e3472a5c7567e8e0ffbf8583/tileTensor.json).
 
-(click link above)
-
+[click for live projection](https://bit.ly/wsiTiles)
 
 ## Snapshots with and without neighbors.
 
